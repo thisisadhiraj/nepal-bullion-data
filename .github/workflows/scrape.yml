@@ -2,8 +2,9 @@ name: Update Nepal Bullion Rates
 
 on:
   schedule:
-    # Runs Sunday–Friday at 05:30 UTC (11:15 AM Nepal Time)
-    - cron: '30 5 * * 0-5'
+    # Runs Sunday–Friday at 11:20 AM NPT (05:35 UTC) and 12:15 PM NPT (06:30 UTC)
+    - cron: '35 5 * * 0-5'
+    - cron: '30 6 * * 0-5'
   workflow_dispatch: # Allows manual testing anytime
 
 permissions:
